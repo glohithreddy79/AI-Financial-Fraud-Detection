@@ -4,7 +4,7 @@
 An AI-powered financial fraud detection application built using Python, Machine Learning, and Streamlit. The system analyses financial transaction data and identifies potentially fraudulent transactions to support safer and smarter financial activities.
 
 ## 🚀 Live Demo
-[Click Here to Use the AI Financial Fraud Detection System](https://ai-financial-fraud-detection-7kupkaxjvo2gf5gqdcshq.streamlit.app/)
+ [Click here to view the Live Demo](https://ai-financial-fraud-detection-7kupkaxxjvo2gf5gqdcshq.streamlit.app/)
  
 ## ✨ Features
 
